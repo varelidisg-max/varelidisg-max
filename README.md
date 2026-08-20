@@ -23,6 +23,8 @@ Freelance web designer and developer based in Montevideo, Uruguay. I build custo
 | **Grilled** | High-end parrilla concept | [View](https://varelidisg-max.github.io/grilled-website) |
 | **BarberUY** | Barbershop demo site | [View](https://varelidisg-max.github.io/berberuy-website) |
 | **FarmaciasUY** | Pharmacy demo site | [View](https://varelidisg-max.github.io/farmaciasuy-website) |
+| **WebsDigitales** | Personal portfolio website | [View](https://websdigitales.com) |
+| **IBE** | Website for Uruguayan restaurant | [View](https://varelidisg-max.github.io/ibe-website/) |
 
 ---
 
