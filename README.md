@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:2d2d2d&height=200&section=header&text=Geronimo%20Varelidis&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Freelance%20Web%20Designer%20%26%20Developer&descAlignY=58&descColor=aaaaaa)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:2d2d2d&height=180&section=header&text=Geronimo+Varelidis&fontSize=50&fontColor=ffffff&fontAlignY=45)
 
 ## About me
 
